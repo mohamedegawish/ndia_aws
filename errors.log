@@ -1,0 +1,47 @@
+[18-Apr-2025 17:52:59 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\NDIA\admin\companies.php:1) in C:\xampp\htdocs\NDIA\admin\companies.php on line 722
+[18-Apr-2025 17:52:59 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 726
+[18-Apr-2025 17:52:59 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 727
+[18-Apr-2025 17:52:59 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 728
+[18-Apr-2025 17:52:59 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 730
+[18-Apr-2025 17:52:59 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 733
+[18-Apr-2025 17:52:59 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 734
+[18-Apr-2025 17:52:59 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 735
+[18-Apr-2025 17:55:44 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 635
+[18-Apr-2025 17:55:44 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 636
+[18-Apr-2025 17:55:44 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 637
+[18-Apr-2025 18:02:19 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\NDIA\admin\companies.php:1) in C:\xampp\htdocs\NDIA\admin\companies.php on line 728
+[18-Apr-2025 18:02:19 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 732
+[18-Apr-2025 18:02:19 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 733
+[18-Apr-2025 18:02:19 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 734
+[18-Apr-2025 18:02:19 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 736
+[18-Apr-2025 18:02:19 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 739
+[18-Apr-2025 18:02:19 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 740
+[18-Apr-2025 18:02:19 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 741
+[18-Apr-2025 18:02:27 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\NDIA\admin\companies.php:1) in C:\xampp\htdocs\NDIA\admin\companies.php on line 728
+[18-Apr-2025 18:02:27 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 732
+[18-Apr-2025 18:02:27 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 733
+[18-Apr-2025 18:02:27 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 734
+[18-Apr-2025 18:02:27 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 736
+[18-Apr-2025 18:02:27 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 739
+[18-Apr-2025 18:02:27 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 740
+[18-Apr-2025 18:02:27 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 741
+[18-Apr-2025 18:03:46 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\NDIA\admin\companies.php:1) in C:\xampp\htdocs\NDIA\admin\companies.php on line 633
+[18-Apr-2025 18:03:46 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 636
+[18-Apr-2025 18:03:46 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 637
+[18-Apr-2025 18:03:46 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 638
+[18-Apr-2025 18:12:43 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\NDIA\admin\companies.php:1) in C:\xampp\htdocs\NDIA\admin\companies.php on line 742
+[18-Apr-2025 18:12:43 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 746
+[18-Apr-2025 18:12:43 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 747
+[18-Apr-2025 18:12:43 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 748
+[18-Apr-2025 18:12:43 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 750
+[18-Apr-2025 18:12:43 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 753
+[18-Apr-2025 18:12:43 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 754
+[18-Apr-2025 18:12:43 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 755
+[18-Apr-2025 18:12:48 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\NDIA\admin\companies.php:1) in C:\xampp\htdocs\NDIA\admin\companies.php on line 742
+[18-Apr-2025 18:12:48 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 746
+[18-Apr-2025 18:12:48 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 747
+[18-Apr-2025 18:12:48 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 748
+[18-Apr-2025 18:12:48 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 750
+[18-Apr-2025 18:12:48 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 753
+[18-Apr-2025 18:12:48 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 754
+[18-Apr-2025 18:12:48 Europe/Berlin] PHP Deprecated:  Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\NDIA\admin\companies.php on line 755

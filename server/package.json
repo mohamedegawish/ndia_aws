@@ -1,0 +1,20 @@
+{
+  "name": "ndia-express-api",
+  "version": "1.0.0",
+  "description": "NDIA E-Commerce Express.js Backend API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "mysql2": "^3.11.0",
+    "express-session": "^1.18.0",
+    "dotenv": "^16.4.0",
+    "cors": "^2.8.5",
+    "bcryptjs": "^2.4.3"
+  },
+  "keywords": ["ndia", "ecommerce", "express", "api"],
+  "license": "ISC"
+}

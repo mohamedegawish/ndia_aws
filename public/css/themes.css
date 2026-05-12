@@ -1,0 +1,329 @@
+/* ══════════════════════════════════════════════════════════════
+   🌊  الدمياطي — Ocean Corporate
+   ──────────────────────────────────────────────────────────────
+   هوية بحرية كلاسيكية: أزرق عميق مع لمسات فضية.
+   مناسب للشركات الرسمية بأسلوب احترافي هادئ.
+   ══════════════════════════════════════════════════════════════ */
+[data-theme="aldomiaty"] {
+    /* Brand */
+    --primary-color: #1B4F8A;
+    --primary-hover: #143D6B;
+    --secondary-color: #5BA4D9;
+    --secondary-color2: #5BA4D9;
+    --accent-color: #E8913A;
+
+    /* Surfaces */
+    --bg-color: #EFF4F9;
+    --card-bg: #FFFFFF;
+    --footer-bg: #102A44;
+
+    /* Text */
+    --text-color: #1B2A3D;
+    --text-color2: #1B2A3D;
+    --text-light: #5A7392;
+    --text-muted: #8BA3BF;
+
+    /* Borders & Shadows */
+    --border-color: #C8D9EA;
+    --shadow-sm: 0 1px 3px rgba(27, 79, 138, 0.08);
+    --shadow: 0 4px 12px rgba(27, 79, 138, 0.12);
+    --shadow-lg: 0 10px 25px rgba(27, 79, 138, 0.16);
+
+    /* Status */
+    --info-bg: #DBEAFE;
+    --info-border: #93C5FD;
+    --info-text: #1E40AF;
+    --success-bg: #D1FAE5;
+    --success-border: #6EE7B7;
+    --success-text: #065F46;
+}
+
+
+/* ══════════════════════════════════════════════════════════════
+   🫒  كاتيلو — Olive Nature
+   ──────────────────────────────────────────────────────────────
+   هوية طبيعية عضوية: أخضر زيتوني مع ذهبي دافئ.
+   تعكس الجودة الطبيعية والأصالة.
+   ══════════════════════════════════════════════════════════════ */
+[data-theme="katilo"] {
+    /* Brand */
+    --primary-color: #6B7B3A;
+    --primary-hover: #556230;
+    --secondary-color: #B4A24A;
+    --secondary-color2: #97B522;
+    --accent-color: #D4A843;
+
+    /* Surfaces */
+    --bg-color: #F5F4EE;
+    --card-bg: #FDFCF7;
+    --footer-bg: #2E3320;
+
+    /* Text */
+    --text-color: #2E3320;
+    --text-color2: #2E3320;
+    --text-light: #5C6648;
+    --text-muted: #8A9472;
+
+    /* Borders & Shadows */
+    --border-color: #D5D2BC;
+    --shadow-sm: 0 1px 3px rgba(107, 123, 58, 0.07);
+    --shadow: 0 4px 12px rgba(107, 123, 58, 0.1);
+    --shadow-lg: 0 10px 25px rgba(107, 123, 58, 0.14);
+
+    /* Status */
+    --success-bg: #ECFCCB;
+    --success-border: #BEF264;
+    --success-text: #365314;
+}
+
+
+/* ══════════════════════════════════════════════════════════════
+   ✨  ريما ايجيبتو — Luxury Dark Gold
+   ──────────────────────────────────────────────────────────────
+   هوية فخمة داكنة: ذهبي ملكي على خلفية شاركول.
+   أنيقة ومميزة بإحساس البريميوم.
+   ══════════════════════════════════════════════════════════════ */
+[data-theme="rima"] {
+    /* Brand */
+    --primary-color: #C9A54E;
+    --primary-hover: #B8923A;
+    --secondary-color: #8B7355;
+    --secondary-color2: #E8DCC8;
+    --accent-color: #E9E3D7;
+
+    /* Surfaces */
+    --bg-color: #2A2928;
+    --card-bg: #3D3C3A;
+    --footer-bg: #1E1D1C;
+    --glass-bg: rgba(61, 60, 58, 0.85);
+    --glass-border: rgba(90, 81, 69, 0.4);
+
+    /* Text */
+    --text-color: #F0ECE4;
+    --text-color2: #F0ECE4;
+    --text-light: #BFB49E;
+    --text-muted: #8C8272;
+
+    /* Borders & Shadows */
+    --border-color: #5A5145;
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.25);
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+    --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.45);
+
+    /* Danger - softer for dark theme */
+    --danger-color: #E07B6B;
+    --danger-bg: #4A2C2C;
+    --danger-border: #7A3F3F;
+    --danger-text: #F5B8B0;
+
+    /* Info */
+    --info-bg: #2E3A44;
+    --info-border: #4A6070;
+    --info-text: #A8CCDF;
+
+    /* Success */
+    --success-bg: #2A3F2E;
+    --success-border: #3F6B42;
+    --success-text: #A8D5AB;
+
+    /* Warning */
+    --warning-bg: #3F3A28;
+    --warning-border: #6B5F3A;
+    --warning-text: #E0D099;
+
+    /* Muted */
+    --muted-bg: #3A3938;
+    --muted-border: #524F4A;
+    --muted-text: #8C8272;
+}
+
+/* Rima-specific component overrides for dark mode */
+[data-theme="rima"] .product-card {
+    border-color: var(--border-color);
+}
+
+[data-theme="rima"] .product-card:hover {
+    box-shadow: 0 8px 30px rgba(201, 165, 78, 0.15);
+    border-color: var(--primary-color);
+}
+
+[data-theme="rima"] .search-bar input {
+    background-color: var(--card-bg);
+    color: var(--text-color);
+    border-color: var(--border-color);
+}
+
+[data-theme="rima"] .search-bar input::placeholder {
+    color: var(--text-muted);
+}
+
+[data-theme="rima"] .sidebar {
+    background: var(--card-bg);
+    border-left-color: var(--border-color);
+}
+
+    background: linear-gradient(135deg,
+            rgba(201, 165, 165, 0.85),
+            rgba(42, 41, 40, 0.9)),
+        url('../../storage/img/back.jpg') no-repeat center center/cover;
+}
+
+[data-theme="rima"] .section-title::after {
+    background: linear-gradient(90deg, transparent, var(--primary-color), transparent);
+    height: 2px;
+    width: 120px;
+}
+
+[data-theme="rima"] .popup {
+    background: #1E1D1C;
+}
+
+[data-theme="rima"] .form-group input:focus,
+[data-theme="rima"] .form-control:focus {
+    box-shadow: 0 0 0 3px rgba(201, 165, 78, 0.2);
+}
+
+[data-theme="rima"] .button-outline {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
+
+[data-theme="rima"] .button-outline:hover:not(:disabled) {
+    background: rgba(201, 165, 78, 0.15);
+    color: var(--primary-color);
+}
+
+[data-theme="rima"] .company-details-item {
+    background: var(--bg-color);
+    border-color: var(--border-color);
+}
+
+[data-theme="rima"] .company-details-item strong {
+    color: var(--primary-color);
+}
+
+[data-theme="rima"] .active-filters-title {
+    color: var(--text-color);
+}
+
+[data-theme="rima"] .filter-tag {
+    background: var(--card-bg);
+    border-color: var(--border-color);
+    color: var(--text-color);
+}
+
+[data-theme="rima"] .clear-all-filters {
+    color: var(--primary-color);
+}
+
+[data-theme="rima"] .mini-cart-item {
+    border-bottom-color: var(--border-color);
+}
+
+[data-theme="rima"] .mini-cart-footer {
+    background-color: var(--bg-color);
+}
+
+
+
+/* ══════════════════════════════════════════════════════════════
+   🟢  شومان — Fresh Energetic
+   ──────────────────────────────────────────────────────────────
+   هوية حيوية منعشة: أخضر زاهي مع برتقالي نشيط.
+   تعكس الطاقة والحداثة والنشاط.
+   ══════════════════════════════════════════════════════════════ */
+[data-theme="shouman"] {
+    /* Brand */
+    --primary-color: #10B756;
+    --primary-hover: #0A9445;
+    --secondary-color: #F59E0B;
+    --secondary-color2: #F59E0B;
+    --accent-color: #EF4444;
+
+    /* Surfaces */
+    --bg-color: #F0FDF4;
+    --card-bg: #FFFFFF;
+    --footer-bg: #064E2B;
+
+    /* Text */
+    --text-color: #14532D;
+    --text-color2: #14532D;
+    --text-light: #3F7A54;
+    --text-muted: #6DA67E;
+
+    /* Borders & Shadows */
+    --border-color: #BBF7D0;
+    --shadow-sm: 0 1px 3px rgba(16, 183, 86, 0.08);
+    --shadow: 0 4px 12px rgba(16, 183, 86, 0.12);
+    --shadow-lg: 0 10px 25px rgba(16, 183, 86, 0.16);
+
+    /* Status */
+    --success-bg: #DCFCE7;
+    --success-border: #86EFAC;
+    --success-text: #14532D;
+    --warning-bg: #FEF9C3;
+    --warning-border: #FDE68A;
+    --warning-text: #713F12;
+}
+
+/* Shouman: energetic gradient for hero */
+[data-theme="shouman"] .hero-section {
+    background: linear-gradient(135deg,
+            rgba(16, 183, 86, 0.85),
+            rgba(245, 158, 11, 0.7)),
+        url('../../storage/img/back.jpg') no-repeat center center/cover;
+}
+
+[data-theme="shouman"] .product-card:hover {
+    box-shadow: 0 8px 25px rgba(16, 183, 86, 0.15);
+}
+
+
+/* ══════════════════════════════════════════════════════════════
+   🪵  الهلب — Warm Earthy
+   ──────────────────────────────────────────────────────────────
+   هوية دافئة ترابية: بني خشبي مع أخضر غابوي.
+   تعكس الطبيعة والحرفية والدفء.
+   ══════════════════════════════════════════════════════════════ */
+[data-theme="elhelb"] {
+    /* Brand */
+    --primary-color: #8B6B3D;
+    --primary-hover: #72572F;
+    --secondary-color: #6B8C42;
+    --secondary-color2: #6B8C42;
+    --accent-color: #C87533;
+
+    /* Surfaces */
+    --bg-color: #FAF6F1;
+    --card-bg: #FFFDF9;
+    --footer-bg: #3A2E1E;
+
+    /* Text */
+    --text-color: #3A2E1E;
+    --text-color2: #3A2E1E;
+    --text-light: #6B5D4A;
+    --text-muted: #9A8D7A;
+
+    /* Borders & Shadows */
+    --border-color: #E0D4C3;
+    --shadow-sm: 0 1px 3px rgba(139, 107, 61, 0.08);
+    --shadow: 0 4px 12px rgba(139, 107, 61, 0.1);
+    --shadow-lg: 0 10px 25px rgba(139, 107, 61, 0.14);
+
+    /* Status */
+    --success-bg: #E6F4D7;
+    --success-border: #B3D98E;
+    --success-text: #3B5C1F;
+}
+
+/* Elhelb: warm earthy hero gradient */
+[data-theme="elhelb"] .hero-section {
+    background: linear-gradient(135deg,
+            rgba(139, 107, 61, 0.8),
+            rgba(107, 140, 66, 0.7)),
+        url('../../storage/img/back.jpg') no-repeat center center/cover;
+}
+
+[data-theme="elhelb"] .product-card:hover {
+    box-shadow: 0 8px 25px rgba(139, 107, 61, 0.12);
+}

@@ -1,0 +1,15 @@
+[16-Apr-2025 19:17:28 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Incorrect table definition; there can be only one auto column and it must be defined as a key in C:\xampp\htdocs\store\admin\actions\process_create_table.php:108
+Stack trace:
+#0 C:\xampp\htdocs\store\admin\actions\process_create_table.php(108): mysqli_query(Object(mysqli), 'CREATE TABLE IF...')
+#1 {main}
+  thrown in C:\xampp\htdocs\store\admin\actions\process_create_table.php on line 108
+[16-Apr-2025 19:18:32 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Incorrect table definition; there can be only one auto column and it must be defined as a key in C:\xampp\htdocs\store\admin\actions\process_create_table.php:108
+Stack trace:
+#0 C:\xampp\htdocs\store\admin\actions\process_create_table.php(108): mysqli_query(Object(mysqli), 'CREATE TABLE IF...')
+#1 {main}
+  thrown in C:\xampp\htdocs\store\admin\actions\process_create_table.php on line 108
+[16-Apr-2025 19:18:33 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Incorrect table definition; there can be only one auto column and it must be defined as a key in C:\xampp\htdocs\store\admin\actions\process_create_table.php:108
+Stack trace:
+#0 C:\xampp\htdocs\store\admin\actions\process_create_table.php(108): mysqli_query(Object(mysqli), 'CREATE TABLE IF...')
+#1 {main}
+  thrown in C:\xampp\htdocs\store\admin\actions\process_create_table.php on line 108

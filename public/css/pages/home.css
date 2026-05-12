@@ -1,0 +1,223 @@
+/* ============================================
+   NDIA E-Commerce — Home Page Styles
+   ============================================ */
+
+/* ── Hero Section ── */
+.hero-section {
+    background: linear-gradient(135deg,
+            color-mix(in srgb, var(--primary-color) 85%, transparent),
+            color-mix(in srgb, var(--secondary-color) 70%, transparent)),
+        url('/NDIA/storage/img/back.jpg') no-repeat center center/cover;
+    color: #fff;
+    text-align: center;
+    padding: 5rem 1.5rem;
+    border-radius: var(--border-radius-lg);
+    margin-bottom: 2.5rem;
+    box-shadow: var(--shadow);
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 700;
+    margin-bottom: 1rem;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.4);
+}
+
+.hero-section h2 {
+    font-size: clamp(1.1rem, 3vw, 1.35rem);
+    opacity: 0.95;
+    font-weight: 400;
+    margin-bottom: 2rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-section .button {
+    font-size: 1.05rem;
+    padding: 0.9rem 2rem;
+    background-color: var(--card-bg);
+    color: var(--primary-color);
+    font-weight: 600;
+    box-shadow: var(--shadow);
+}
+
+.hero-section .button:hover {
+    background-color: color-mix(in srgb, var(--card-bg) 95%, black);
+    transform: translateY(-2px);
+}
+
+.hero-section .button i {
+    transition: transform 0.3s ease;
+    margin-right: 0.5rem;
+}
+
+.hero-section .button:hover i {
+    transform: translateX(-3px);
+}
+
+/* ── Products Section ── */
+#products-section {
+    margin-bottom: 2.5rem;
+}
+
+.section-title {
+    font-size: 1.85rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    text-align: center;
+    position: relative;
+    padding-bottom: 0.75rem;
+    color: var(--text-color);
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 70px;
+    height: 4px;
+    background-color: var(--primary-color);
+    border-radius: 2px;
+}
+
+/* ── Product Grid ── */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 1.75rem;
+}
+
+/* ── Active Filters ── */
+.active-filters {
+    background: color-mix(in srgb, var(--border-color) 50%, var(--bg-color));
+    padding: 1rem 1.5rem;
+    border-radius: var(--border-radius);
+    margin-bottom: 1.5rem;
+    border: 1px solid var(--border-color);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    align-items: center;
+    font-size: 0.9rem;
+}
+
+.active-filters-title {
+    font-weight: 600;
+    margin-left: 0.5rem;
+    color: var(--text-color);
+}
+
+.filter-tag {
+    background: var(--card-bg);
+    padding: 0.4rem 0.9rem;
+    border-radius: var(--border-radius-lg);
+    display: inline-flex;
+    align-items: center;
+    font-size: 0.85rem;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border-color);
+    transition: var(--transition);
+}
+
+.filter-tag:hover { box-shadow: var(--shadow); }
+.filter-tag span { color: var(--text-light); margin-left: 0.5rem; }
+.filter-tag strong { color: var(--text-color); font-weight: 500; }
+
+.filter-tag a {
+    color: var(--danger-color);
+    margin-right: 0.6rem;
+    font-weight: bold;
+    font-size: 1.1em;
+    line-height: 1;
+    padding: 0.1rem 0.2rem;
+    border-radius: 50%;
+    transition: var(--transition);
+}
+
+.filter-tag a:hover {
+    color: #fff;
+    background-color: var(--danger-color);
+    transform: scale(1.1);
+}
+
+.clear-all-filters {
+    color: var(--primary-color);
+    font-weight: 500;
+    margin-right: auto;
+    text-decoration: none;
+    padding: 0.4rem 0.8rem;
+    border-radius: var(--border-radius);
+    border: 1px dashed var(--primary-color);
+    transition: var(--transition);
+}
+
+.clear-all-filters:hover {
+    color: #fff;
+    background-color: var(--primary-color);
+    border-style: solid;
+}
+
+.no-filters-info {
+    background: color-mix(in srgb, var(--primary-color) 10%, var(--bg-color));
+    color: color-mix(in srgb, var(--primary-color) 80%, black);
+    border: 1px solid color-mix(in srgb, var(--primary-color) 30%, transparent);
+    padding: 1rem 1.5rem;
+    border-radius: var(--border-radius);
+    margin-bottom: 1.5rem;
+    text-align: center;
+    font-size: 0.95rem;
+}
+
+.no-filters-info i { margin-left: 0.5rem; }
+
+/* ── Contact Section ── */
+#contact {
+    text-align: center;
+    background: var(--card-bg);
+    padding: 2.5rem 1.5rem;
+    border-radius: var(--border-radius-lg);
+    box-shadow: var(--shadow-sm);
+    margin-top: 2rem;
+}
+
+/* ── Home Page Responsive ── */
+@media (max-width: 992px) {
+    .hero-section { padding: 4rem 1.5rem; }
+}
+
+@media (max-width: 767px) {
+    .hero-section { padding: 3rem 1rem; }
+    .hero-section h1 { font-size: 1.8rem; }
+    .hero-section h2 { font-size: 1.1rem; }
+    .section-title { font-size: 1.6rem; margin-bottom: 1.5rem; }
+
+    .active-filters {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.5rem;
+    }
+
+    .clear-all-filters {
+        margin-right: 0;
+        margin-top: 0.75rem;
+        text-align: center;
+    }
+
+    .filter-tag { justify-content: space-between; }
+
+    .product-grid {
+        grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+        gap: 1rem;
+    }
+
+    .product-image { height: 190px; }
+    .product-info { padding: 1rem; gap: 0.5rem; }
+    .product-info h3 { font-size: 1rem; min-height: 2.8em; }
+    .product-price { font-size: 1.15rem; }
+    .add-to-cart-button { padding: 0.7rem; font-size: 0.9rem; }
+}

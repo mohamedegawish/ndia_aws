@@ -1,0 +1,105 @@
+/* ============================================
+   NDIA E-Commerce — Premium Design Tokens & Variables
+   ============================================ */
+
+:root {
+    /* ── Brand Colors (Vibrant & Premium) ── */
+    --primary-color: #4338ca;      /* Indigo 700 */
+    --primary-hover: #3730a3;      /* Indigo 800 */
+    --primary-light: #e0e7ff;      /* Indigo 100 */
+    --secondary-color: #10b981;    /* Emerald 500 */
+    --secondary-color2: #34d399;   /* Emerald 400 */
+    --secondary-hover: #059669;    /* Emerald 600 */
+    --accent-color: #f59e0b;       /* Amber 500 */
+
+    /* ── Semantic Colors ── */
+    --success-color: #10b981;
+    --danger-color: #ef4444;
+    --warning-color: #f59e0b;
+    --info-color: #3b82f6;
+
+    /* ── Text Colors ── */
+    --text-color: #1e293b;         /* Slate 800 */
+    --text-color2: #334155;        /* Slate 700 */
+    --text-light: #64748b;         /* Slate 500 */
+    --text-muted: #94a3b8;         /* Slate 400 */
+
+    /* ── Background Colors ── */
+    --bg-color: #f8fafc;           /* Slate 50 */
+    --card-bg: rgba(255, 255, 255, 0.9); /* Translucent White for Glass */
+    --footer-bg: #0f172a;          /* Slate 900 */
+
+    /* ── Borders & Outlines ── */
+    --border-color: #e2e8f0;       /* Slate 200 */
+    --border-color-focus: var(--primary-color);
+
+    /* ── Border Radius (Softer, Modern) ── */
+    --border-radius-sm: 8px;
+    --border-radius: 12px;
+    --border-radius-lg: 20px;
+    --border-radius-xl: 32px;
+    --border-radius-pill: 9999px;
+
+    /* ── Premium Shadows ── */
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
+    --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -4px rgba(0, 0, 0, 0.05);
+    --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+    --shadow-hover: 0 25px 30px -5px rgba(0, 0, 0, 0.12), 0 15px 15px -10px rgba(0, 0, 0, 0.08); /* Lift effect */
+
+    /* ── Typography (Tajawal) ── */
+    --font-sans: 'Tajawal', system-ui, -apple-system, sans-serif;
+    --font-weight-light: 300;
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --font-weight-extrabold: 800;
+
+    --font-size-xs: 0.75rem;
+    --font-size-sm: 0.875rem;
+    --font-size-base: 1rem;
+    --font-size-lg: 1.125rem;
+    --font-size-xl: 1.25rem;
+    --font-size-xxl: 1.5rem;
+    --font-size-xxxl: 2.25rem;
+    --font-size-hero: 3rem;
+
+    /* ── Spacing ── */
+    --spacing-xs: 0.25rem;
+    --spacing-sm: 0.5rem;
+    --spacing-md: 1rem;
+    --spacing-lg: 1.5rem;
+    --spacing-xl: 2.5rem;
+    --spacing-xxl: 4rem;
+    --spacing-xxxl: 6rem;
+
+    /* ── Layout ── */
+    --sidebar-width-desktop: 280px;
+    --header-height: 80px;         /* Taller header */
+    --container-max-width: 1440px;
+
+    /* ── Transitions & Animations ── */
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-fast: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    /* ── Status Colors ── */
+    --info-bg: #eff6ff;
+    --info-border: #bfdbfe;
+    --info-text: #1d4ed8;
+    --success-bg: #ecfdf5;
+    --success-border: #a7f3d0;
+    --success-text: #047857;
+    --warning-bg: #fffbeb;
+    --warning-border: #fde68a;
+    --warning-text: #b45309;
+    --danger-bg: #fef2f2;
+    --danger-border: #fecaca;
+    --danger-text: #b91c1c;
+
+    /* ── Glassmorphism ── */
+    --glass-bg: rgba(255, 255, 255, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.5);
+    --glass-blur: blur(12px);
+}

@@ -1,0 +1,243 @@
+/* ============================================
+   NDIA E-Commerce — Auth Pages (Login/Register) Premium
+   ============================================ */
+
+.auth-page-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+    padding: var(--spacing-xxl) 0;
+    min-height: calc(100vh - var(--header-height));
+}
+
+/* ── Animated Gradient Background ── */
+.login-page-background,
+.register-page-background {
+    background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    position: relative;
+    z-index: 0;
+}
+
+.login-page-background::before,
+.register-page-background::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(5px); /* Soft subtle blur over background */
+    z-index: -1;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ── Glassmorphism Container ── */
+.login-container,
+.register-container {
+    background: var(--glass-bg);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--glass-border);
+    padding: var(--spacing-xxl);
+    border-radius: var(--border-radius-xl);
+    box-shadow: var(--shadow-lg);
+    max-width: 480px;
+    width: 90%;
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+}
+
+.register-container {
+    max-width: 550px;
+}
+
+/* Container accent lines */
+.login-container::before,
+.register-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 6px;
+    background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+}
+
+.login-container h2,
+.register-container h2 {
+    text-align: center;
+    color: var(--text-color);
+    margin-bottom: var(--spacing-xl);
+    font-weight: var(--font-weight-extrabold);
+    font-size: var(--font-size-xxxl);
+    letter-spacing: -0.5px;
+}
+
+/* ── Floating Labels Form Group ── */
+.form-floating {
+    position: relative;
+    margin-bottom: var(--spacing-lg);
+}
+
+.form-floating input {
+    width: 100%;
+    padding: 1.25rem 1rem 0.5rem 1rem;
+    font-size: var(--font-size-base);
+    border: 2px solid transparent;
+    border-radius: var(--border-radius-sm);
+    background-color: rgba(255, 255, 255, 0.8);
+    transition: var(--transition);
+    color: var(--text-color);
+}
+
+.form-floating input:focus {
+    background-color: #fff;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 4px var(--primary-light);
+}
+
+.form-floating label {
+    position: absolute;
+    top: 1rem;
+    right: 1rem; /* RTL */
+    color: var(--text-muted);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-medium);
+    pointer-events: none;
+    transition: var(--transition-bounce);
+    transform-origin: top right;
+}
+
+.form-floating input:focus ~ label,
+.form-floating input:not(:placeholder-shown) ~ label {
+    transform: translateY(-0.75rem) scale(0.85);
+    color: var(--primary-color);
+}
+
+/* Ensure placeholder is invisible but exists for the hack */
+.form-floating input::placeholder {
+    color: transparent;
+}
+
+/* ── Buttons ── */
+.auth-button {
+    width: 100%;
+    padding: 1rem;
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-hover));
+    color: #fff;
+    border: none;
+    border-radius: var(--border-radius-lg);
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-bold);
+    cursor: pointer;
+    transition: var(--transition);
+    margin-top: var(--spacing-md);
+    box-shadow: 0 4px 15px rgba(67, 56, 202, 0.3);
+}
+
+.auth-button:hover:not(:disabled) {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(67, 56, 202, 0.4);
+}
+
+.auth-button:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+/* ── Links ── */
+.auth-link {
+    text-align: center;
+    margin-top: var(--spacing-lg);
+    font-size: var(--font-size-base);
+    color: var(--text-color2);
+}
+
+.auth-link a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: var(--font-weight-bold);
+    transition: var(--transition);
+    border-bottom: 2px solid transparent;
+}
+
+.auth-link a:hover {
+    border-bottom-color: var(--primary-color);
+}
+
+/* ── Role Selection (Register) ── */
+.user-role-selector {
+    display: flex;
+    gap: 15px;
+    margin-top: 5px;
+    margin-bottom: var(--spacing-lg);
+}
+
+.role-card {
+    flex: 1;
+    position: relative;
+}
+
+.role-card input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+}
+
+.role-card label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.6);
+    border: 2px solid transparent;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    transition: var(--transition);
+    font-weight: var(--font-weight-bold);
+    color: var(--text-color2);
+}
+
+.role-card label i {
+    font-size: 1.5rem;
+    color: var(--text-light);
+    transition: var(--transition);
+}
+
+.role-card input[type="radio"]:checked + label {
+    background: #fff;
+    border-color: var(--primary-color);
+    box-shadow: 0 4px 15px rgba(67, 56, 202, 0.1);
+    color: var(--primary-color);
+}
+
+.role-card input[type="radio"]:checked + label i {
+    color: var(--primary-color);
+}
+
+.role-card label:hover {
+    background: rgba(255, 255, 255, 0.9);
+}
+
+/* ── Auth Responsive ── */
+@media (max-width: 767px) {
+    .auth-page-wrapper { padding: var(--spacing-lg) 0; }
+    
+    .login-container,
+    .register-container {
+        padding: var(--spacing-xl) var(--spacing-md);
+        border-radius: var(--border-radius-lg);
+    }
+
+    .login-container h2,
+    .register-container h2 {
+        font-size: var(--font-size-xxl);
+    }
+}

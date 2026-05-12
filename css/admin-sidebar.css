@@ -1,0 +1,168 @@
+/* Admin Sidebar Styles */
+:root {
+    --primary-color: #563A9C;
+    --secondary-color: #28a745;
+    --sidebar-bg: #1e2a44;
+    --card-bg: #ffffff;
+    --text-color: #2d3748;
+    --border-radius: 12px;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    --transition: all 0.3s ease;
+    --sidebar-width: 280px;
+    --sidebar-mobile-width: 260px;
+}
+
+.sidebar {
+    background-color: var(--sidebar-bg);
+    color: #fff;
+    width: var(--sidebar-width);
+    padding: 1rem 0;
+    display: flex;
+    flex-direction: column;
+    transition: var(--transition);
+    box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    z-index: 1000;
+    overflow-y: auto;
+}
+
+/* For pages where sidebar is initially hidden on mobile */
+@media (max-width: 768px) {
+    .sidebar {
+        right: -100%;
+        width: var(--sidebar-mobile-width);
+    }
+    .sidebar.active {
+        right: 0;
+    }
+}
+
+.sidebar-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 1.5rem 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-header h2 {
+    margin: 0;
+    font-size: clamp(1.2rem, 4vw, 1.4rem);
+    color: #fff;
+}
+
+.sidebar ul {
+    list-style: none;
+    width: 100%;
+    margin-top: 1rem;
+}
+
+.sidebar ul li a {
+    display: flex;
+    align-items: center;
+    padding: 0.875rem 1.5rem;
+    color: #e2e8f0;
+    text-decoration: none;
+    font-size: clamp(0.9rem, 3vw, 1rem);
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.sidebar ul li a:hover {
+    background-color: #2d3b55;
+    color: #fff;
+}
+
+.sidebar ul li a.active {
+    background-color: var(--primary-color);
+    color: #fff;
+    position: relative;
+}
+
+.sidebar ul li a.active::before {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 4px;
+    height: 60%;
+    background-color: #fff;
+    border-radius: 0 4px 4px 0;
+}
+
+.sidebar ul li a i {
+    margin-left: 0.75rem;
+    width: 1.5rem;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+/* Sidebar Toggle Button (Floating) */
+.toggle-sidebar {
+    background: var(--primary-color);
+    color: #fff;
+    border: none;
+    padding: 0.6rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    position: fixed;
+    top: 1.5rem;
+    right: 1.5rem;
+    z-index: 1100;
+}
+
+.toggle-sidebar:hover {
+    background: #7b5bb8;
+    transform: scale(1.05);
+}
+
+/* Desktop behavior: Hide toggle button and show sidebar by default */
+@media (min-width: 769px) {
+    .toggle-sidebar {
+        display: none;
+    }
+    .main-content {
+        margin-right: var(--sidebar-width);
+    }
+}
+
+/* Sidebar Overlay for Mobile */
+.sidebar-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+    opacity: 0;
+    visibility: hidden;
+    transition: var(--transition);
+}
+
+.sidebar-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Collapsed state for desktop (optional, but good to have) */
+.sidebar.collapsed {
+    width: 70px;
+}
+
+.sidebar.collapsed .sidebar-header h2,
+.sidebar.collapsed ul li a span {
+    display: none;
+}
+
+.sidebar.collapsed ~ .main-content {
+    margin-right: 70px;
+}

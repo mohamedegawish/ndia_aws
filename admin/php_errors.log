@@ -1,0 +1,35 @@
+[16-Apr-2025 19:39:41 Europe/Berlin] PHP Warning:  require_once(../../../conn.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\store\admin\products.php on line 14
+[16-Apr-2025 19:39:41 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required '../../../conn.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\store\admin\products.php:14
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\store\admin\products.php on line 14
+[16-Apr-2025 19:39:43 Europe/Berlin] PHP Warning:  require_once(../../../conn.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\store\admin\products.php on line 14
+[16-Apr-2025 19:39:43 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required '../../../conn.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\store\admin\products.php:14
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\store\admin\products.php on line 14
+[16-Apr-2025 19:39:44 Europe/Berlin] PHP Warning:  require_once(../../../conn.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\store\admin\products.php on line 14
+[16-Apr-2025 19:39:44 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required '../../../conn.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\store\admin\products.php:14
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\store\admin\products.php on line 14
+[16-Apr-2025 19:39:44 Europe/Berlin] PHP Warning:  require_once(../../../conn.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\store\admin\products.php on line 14
+[16-Apr-2025 19:39:44 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required '../../../conn.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\store\admin\products.php:14
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\store\admin\products.php on line 14
+[16-Apr-2025 19:39:44 Europe/Berlin] PHP Warning:  require_once(../../../conn.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\store\admin\products.php on line 14
+[16-Apr-2025 19:39:44 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required '../../../conn.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\store\admin\products.php:14
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\store\admin\products.php on line 14
+[16-Apr-2025 19:39:45 Europe/Berlin] PHP Warning:  require_once(../../../conn.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\store\admin\products.php on line 14
+[16-Apr-2025 19:39:45 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required '../../../conn.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\store\admin\products.php:14
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\store\admin\products.php on line 14
+[16-Apr-2025 19:39:50 Europe/Berlin] PHP Warning:  require_once(../../../conn.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\store\admin\products.php on line 14
+[16-Apr-2025 19:39:50 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required '../../../conn.php' (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\store\admin\products.php:14
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\store\admin\products.php on line 14

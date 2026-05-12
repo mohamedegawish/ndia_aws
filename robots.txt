@@ -1,0 +1,17 @@
+# NDIA E-Commerce — robots.txt
+User-agent: *
+Allow: /
+
+# Disallow admin & internal pages
+Disallow: /admin/
+Disallow: /company/
+Disallow: /customer/
+Disallow: /conn.php
+Disallow: /server/
+
+# Disallow filtered/paginated duplicates from being indexed
+Disallow: /*?page=
+Disallow: /*&page=
+
+# Sitemap location
+Sitemap: http://localhost:8081/NDIA/sitemap.xml

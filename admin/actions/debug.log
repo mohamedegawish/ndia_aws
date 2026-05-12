@@ -1,0 +1,125 @@
+[2025-04-16 19:17:28] process_create_table.php accessed
+[2025-04-16 19:17:28] POST request received: Array
+(
+    [tableName] => products
+    [columnName] => Array
+        (
+            [0] => productId
+        )
+
+    [dataType] => Array
+        (
+            [0] => INT
+        )
+
+    [length] => Array
+        (
+            [0] => 
+        )
+
+    [autoIncrement] => Array
+        (
+            [0] => 1
+        )
+
+    [defaultForeignKey] => company_id
+)
+
+[2025-04-16 19:17:28] Executing SQL: CREATE TABLE IF NOT EXISTS `products` (
+        `id` INT AUTO_INCREMENT PRIMARY KEY,
+        `productId` INT AUTO_INCREMENT, `company_id` INT NOT NULL, CONSTRAINT `fk_products_company` FOREIGN KEY (`company_id`) REFERENCES `companies` (`id`) ON DELETE CASCADE
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+[2025-04-16 19:18:32] process_create_table.php accessed
+[2025-04-16 19:18:32] POST request received: Array
+(
+    [tableName] => products
+    [columnName] => Array
+        (
+            [0] => productId
+        )
+
+    [dataType] => Array
+        (
+            [0] => INT
+        )
+
+    [length] => Array
+        (
+            [0] => 
+        )
+
+    [autoIncrement] => Array
+        (
+            [0] => 1
+        )
+
+    [defaultForeignKey] => company_id
+)
+
+[2025-04-16 19:18:32] Executing SQL: CREATE TABLE IF NOT EXISTS `products` (
+        `id` INT AUTO_INCREMENT PRIMARY KEY,
+        `productId` INT AUTO_INCREMENT, `company_id` INT NOT NULL, CONSTRAINT `fk_products_company` FOREIGN KEY (`company_id`) REFERENCES `companies` (`id`) ON DELETE CASCADE
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+[2025-04-16 19:18:33] process_create_table.php accessed
+[2025-04-16 19:18:33] POST request received: Array
+(
+    [tableName] => products
+    [columnName] => Array
+        (
+            [0] => productId
+        )
+
+    [dataType] => Array
+        (
+            [0] => INT
+        )
+
+    [length] => Array
+        (
+            [0] => 
+        )
+
+    [autoIncrement] => Array
+        (
+            [0] => 1
+        )
+
+    [defaultForeignKey] => company_id
+)
+
+[2025-04-16 19:18:33] Executing SQL: CREATE TABLE IF NOT EXISTS `products` (
+        `id` INT AUTO_INCREMENT PRIMARY KEY,
+        `productId` INT AUTO_INCREMENT, `company_id` INT NOT NULL, CONSTRAINT `fk_products_company` FOREIGN KEY (`company_id`) REFERENCES `companies` (`id`) ON DELETE CASCADE
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+[2025-04-16 19:22:54] process_create_table.php accessed
+[2025-04-16 19:22:54] POST request received: Array
+(
+    [tableName] => products
+    [columnName] => Array
+        (
+            [0] => productId
+        )
+
+    [dataType] => Array
+        (
+            [0] => INT
+        )
+
+    [length] => Array
+        (
+            [0] => 
+        )
+
+    [autoIncrement] => Array
+        (
+            [0] => 1
+        )
+
+    [defaultForeignKey] => company_id
+)
+
+[2025-04-16 19:22:54] Executing SQL: CREATE TABLE IF NOT EXISTS `products` (
+        
+        `productId` INT AUTO_INCREMENT PRIMARY KEY, `company_id` INT NOT NULL, CONSTRAINT `fk_products_company` FOREIGN KEY (`company_id`) REFERENCES `companies` (`id`) ON DELETE CASCADE
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+[2025-04-16 19:22:54] Table 'products' created successfully
